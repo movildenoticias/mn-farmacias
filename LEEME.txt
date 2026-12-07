@@ -1,0 +1,9 @@
+MN Farmacias V3
+Crear repositorio público mn-farmacias en GitHub, rama main.
+Subir el contenido de esta carpeta incluyendo .github/workflows/guardias.yml (no subir el ZIP).
+Settings > Pages > Source > GitHub Actions.
+Actions > Generar placa diaria > Run workflow > main.
+El enlace aparece en Settings > Pages tras el despliegue exitoso.
+La ejecución programada es 11:05 UTC (8:05 Argentina); GitHub puede demorarla.
+Si falla la API no se despliega una nueva placa. El enlace a la placa programada solo aparece si su fecha coincide con hoy. La consulta en vivo se ejecuta al abrir la página.
+La tipografía es Arial, como en V2. No se publica automáticamente en redes.
